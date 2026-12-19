@@ -1,5 +1,11 @@
 # Line 16
 
+
+<!-- payhip-funnel -->
+> **▶ Get Line16 ready to use:** [Buy on Payhip — instant download](https://payhip.com/b/kGHdQ?utm_source=github&utm_medium=readme&utm_campaign=line16) · Support: amexsimoes@gmail.com
+> Prefer building from source? This repo has you covered — see the install/build docs below.
+<!-- /payhip-funnel -->
+
 Free, offline US federal tax calculator for Android.
 
 Line 16 does the arithmetic of a US federal tax return. You type in a dozen numbers off your W-2 and 1099s, and it tells you exactly what goes on each line of your 1040.
